@@ -1,5 +1,3 @@
-
-
 ### What I'm Building
 
 - **[Yearbook](https://github.com/Exodus778/Yearbook)** — A mobile-first year-in-review storytelling engine for independent creators and small businesses. Turns raw sales CSVs into nine illustrated data cards with shareable links.
@@ -10,13 +8,27 @@
 
 ---
 
+### I Also Build Websites for Brands
+
+I create polished, responsive websites for brands and businesses, from real estate and hospitality to watches and creative studios.
+
+- **[Ase](https://ase-tawny.vercel.app)** — A premium creative brand website built with React and GSAP. [Source](https://github.com/Exodus778/Ase)
+- **[Ile Realty](https://ile-3h1z.vercel.app)** — A professional real estate brand website. [Source](https://github.com/Exodus778/Ile-Realty-)
+- **[Casey's Restaurant](https://caseyv1.vercel.app)** — A cinematic restaurant website built for a hospitality brand. [Source](https://github.com/Exodus778/Casey-Resturant-website)
+- **[Navro Logistics](https://github.com/Exodus778/navro-logistics)** — A logistics and transportation brand website.
+- **[Dax Watches](https://github.com/Exodus778/Dax-Watches)** — A premium watch brand website.
+- **[Alice's Restaurant](https://github.com/Exodus778/alice-resturant)** — A polished restaurant website made with React, GSAP, and Framer Motion.
+- **[Beyond Earth](https://github.com/Exodus778/beyond-earth)** — A space academy and educational brand website.
+
+---
+
 ### Core Stack
 
 **Frontend & Motion**  
 `TypeScript` · `JavaScript (ES6+)` · `React` · `Next.js` · `Tailwind CSS` · `Framer Motion` · `GSAP`
 
 **Backend, Data & Tooling**  
-`Python` · `Django` · `Supabase` · `MySQL` · `Netlify Functions` · `Git` . `MongoDB` . `Postgress`
+`Python` · `Django` · `Supabase` · `MySQL` · `Netlify Functions` · `Git` · `MongoDB` · `PostgreSQL`
 
 ---
 
@@ -27,4 +39,3 @@
 - **Developer & Creator Tooling:** Shipping utilities that bridge AI workflows, data storytelling, and everyday productivity.
 
 ---
-
