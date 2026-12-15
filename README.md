@@ -16,7 +16,7 @@
 `TypeScript` · `JavaScript (ES6+)` · `React` · `Next.js` · `Tailwind CSS` · `Framer Motion` · `GSAP`
 
 **Backend, Data & Tooling**  
-`Python` · `Django` · `Supabase` · `MySQL` · `Netlify Functions` · `Git`
+`Python` · `Django` · `Supabase` · `MySQL` · `Netlify Functions` · `Git` . `MongoDB` . `Postgress`
 
 ---
 
