@@ -37,5 +37,5 @@ I create polished, responsive websites for brands and businesses, from real esta
 - **Craft & Performance:** Designing responsive, tactile interfaces where typography, motion, and speed work together without bloat.
 - **Developer & Creator Tooling:** Shipping utilities that bridge AI workflows, data storytelling, and everyday productivity.
 
-----
+--
 
