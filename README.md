@@ -24,7 +24,7 @@ I create polished, responsive websites for brands and businesses, from real esta
 ### Core Stack
 
 **Frontend & Motion**  
-`TypeScript` · `JavaScript (ES6+)` · `React` · `Next.js` · `Tailwind CSS` · `Framer Motion` · `GSAP`.
+`TypeScript` · `JavaScript (ES6+)` · `React` · `Next.js` · `Tailwind CSS` · `Framer Motion` · `GSAP`..
 
 **Backend, Data & Tooling**  
 `Python` · `Django` · `Supabase` · `MySQL` · `Netlify Functions` · `Git` · `MongoDB` · `PostgreSQL`.
