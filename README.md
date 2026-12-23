@@ -15,7 +15,7 @@
 
 ---
 
-### I Also Build Websites for Brands
+### I Also Build Websites for Brands and Businesses
 
 I create polished, responsive websites for brands and businesses, from real estate and hospitality to watches and creative studios.
 
