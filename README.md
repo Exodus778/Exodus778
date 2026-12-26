@@ -3,7 +3,7 @@
 **[Explore my portfolio](https://gregoryexodus.vercel.app/)** — a curated look at the digital experiences I create, including the websites I've built for brands across real estate, hospitality, watches, logistics, education, and creative industries..
 
 
----....
+---......
 
 ### What I'm Building
 
